@@ -2,8 +2,6 @@
 
 A small web app that shows surprising fun facts. Click a button to get a random fact, or add your own to the list.
 
-**Live demo:** https://YOUR-USERNAME.github.io/fun-facts/
-
 ## Features
 
 - Random fact button that fetches a fact from a public API
