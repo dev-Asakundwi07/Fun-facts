@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fun Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Fun Facts</h1>
+  <p>Things that are <mark>surprisingly true</mark>.</p>
+
+  <!-- Random fact section -->
+  <section id="random-section">
+    <button id="random-btn">Show me a random fact</button>
+    <p id="random-fact">Click the button!</p>
+  </section>
+
+  <!-- Add a new fact -->
+  <form id="add-form">
+    <input type="text" id="fact-input" placeholder="Type your own fun fact..." required>
+    <button type="submit">Add fact</button>
+  </form>
+
+  <!-- All facts -->
+  <h2>All facts (<span id="fact-count">0</span>)</h2>
+  <ul id="fact-list"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>

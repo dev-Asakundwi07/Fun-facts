@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+  background: #f4f4f9;
+}
+
+h1 {
+  color: #2a4d8f;
+}
+
+mark {
+  background: #ffe066;
+  padding: 0 4px;
+}
+
+button {
+  background: #2a4d8f;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d3866;
+}
+
+#random-fact {
+  background: white;
+  padding: 16px;
+  border-left: 5px solid #2a4d8f;
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+#add-form {
+  margin: 24px 0;
+  display: flex;
+  gap: 8px;
+}
+
+#fact-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
