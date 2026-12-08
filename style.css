@@ -1,37 +1,53 @@
+:root {
+  --dark-blue: #14305c;
+  --midnight-navy: #0b1633;
+  --sunset-orange: #ff7a29;
+  --text: #ffffff;
+}
+
 body {
   font-family: Arial, sans-serif;
   max-width: 600px;
   margin: 40px auto;
   padding: 0 16px;
-  background: #f4f4f9;
+  background: var(--dark-blue);
+  color: var(--text);
 }
 
 h1 {
-  color: #2a4d8f;
+  color: var(--text);
 }
 
 mark {
-  background: #ffe066;
+  background: var(--sunset-orange);
+  color: var(--midnight-navy);
   padding: 0 4px;
 }
 
 button {
-  background: #2a4d8f;
-  color: white;
+  background: var(--sunset-orange);
+  color: var(--midnight-navy);
   border: none;
   padding: 10px 16px;
   border-radius: 6px;
   cursor: pointer;
+  font-weight: bold;
 }
 
 button:hover {
-  background: #1d3866;
+  filter: brightness(1.12);
+}
+
+button:focus-visible,
+#fact-input:focus-visible {
+  outline: 2px solid var(--sunset-orange);
+  outline-offset: 2px;
 }
 
 #random-fact {
-  background: white;
+  background: var(--midnight-navy);
   padding: 16px;
-  border-left: 5px solid #2a4d8f;
+  border-left: 5px solid var(--dark-blue);
   border-radius: 6px;
   font-size: 18px;
 }
@@ -45,8 +61,15 @@ button:hover {
 #fact-input {
   flex: 1;
   padding: 10px;
-  border: 1px solid #ccc;
+  background: var(--midnight-navy);
+  color: var(--text);
+  border: 1px solid var(--midnight-navy);
   border-radius: 6px;
+}
+
+#fact-input::placeholder {
+  color: var(--text);
+  opacity: 0.6;
 }
 
 ul {
@@ -55,7 +78,7 @@ ul {
 }
 
 li {
-  background: white;
+  background: var(--midnight-navy);
   padding: 12px;
   margin-bottom: 8px;
   border-radius: 6px;
